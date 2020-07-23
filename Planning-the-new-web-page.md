@@ -4,3 +4,26 @@
 * News
 * Projects
 * Publications
+# View
+## Home
+<table>
+<tbody>
+  <tr>
+    <td colspan="2">Navbar</td>
+  </tr>
+  <tr>
+    <td>Very short about. Link to about</td>
+    <td rowspan="2">Twitter feedback</td>
+  </tr>
+  <tr>
+    <td>Carousel</td>
+  </tr>
+  <tr>
+    <td>News</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">Footer</td>
+  </tr>
+</tbody>
+</table>
