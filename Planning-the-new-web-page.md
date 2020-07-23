@@ -31,3 +31,15 @@
 </table>
 
 ## Research
+
+<table>
+<tbody>
+  <tr>
+    <td rowspan="2">Nav menu<br>CV<br>Machine Learning<br>Bioinfo<br>Network<br></td>
+    <td>CV:<br>- 1<br>- 2<br>Read More CV...</td>
+  </tr>
+  <tr>
+    <td>Bioinfo<br>- 1<br>- 2<br>Read More Bioinfo</td>
+  </tr>
+</tbody>
+</table>
